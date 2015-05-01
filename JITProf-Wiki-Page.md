@@ -31,15 +31,15 @@ for(var i=0;i<10000;i++) {
 This time, the JIT-engine will always use contiguous memory space for array and array accessing is much faster.
 This simple change leads to 10X-20X speedup on Firefox and Chrome.
 
-Note that there are different JIT-unfriendly code patterns, those patterns relate to memory model, polymorphic operations, hidden classes and inline caching. More details are in our [technical report](docs/TR.md).
+Note that there are different JIT-unfriendly code patterns, those patterns relate to memory model, polymorphic operations, hidden classes and inline caching. More details are in our [technical report](http://www.eecs.berkeley.edu/Pubs/TechRpts/2014/EECS-2014-144.pdf).
 
 #### How does JITProf work?
 
 JITProf monitors the execution of a JavaScript program and analyses its runtime behavior to pinpoint the JIT-unfriendly code location.
 
 For the previous example, JITProf will pinpoint to ```array[i] = i;``` and tells you the code is accessing a non-contiguous array
-frequently. Note that this is only one of those JIT-unfriendly code patterns deteted by JITProf. 
-For more details, please [read this document](docs/TR.md).
+frequently. Note that this is only one of those JIT-unfriendly code patterns detected by JITProf. 
+For more details, please [read this document](./JITProf-Wiki-Page).
 
 #### Overall how much speedup after removing JIT-unfriendly code?
 
