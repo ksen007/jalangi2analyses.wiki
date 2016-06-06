@@ -25,4 +25,4 @@ pip install mitmproxy==0.11.3
 ```
 
 #### Install mitmproxy certificate
-This is a really important step! To make sure that mitmproxy works with HTTPS requests, following the instructions in this document.
+This is a really important step! To make sure that mitmproxy works with HTTPS requests, following the instructions in [this document](https://github.com/ksen007/jalangi2analyses/blob/master/doc/mitmproxy-install.pdf).
