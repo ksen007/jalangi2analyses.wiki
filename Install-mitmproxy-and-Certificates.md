@@ -19,7 +19,7 @@ pip install pyOpenSSL
 Install
 -------------
 
-Note that current the newer version of mitmproxy may have some problem with HTTPS protocol, so make sure that you install mitmproxy (v0.11.3) by typing the following command in the terminal:
+Note that currently the newer version of mitmproxy may have some problem with HTTPS protocol, so make sure that you install mitmproxy (v0.11.3) by typing the following command in the terminal:
 ```
 pip install mitmproxy==0.11.3
 ```
