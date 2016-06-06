@@ -1,4 +1,3 @@
-#### Install mitmproxy
 
 This document only walks through the installation of mitmproxy on Mac OS for Dynamic analysis on JITProf and DLint. If you are using other operating system, please go to the [official document](http://docs.mitmproxy.org/en/latest/).
 
