@@ -4,7 +4,7 @@ This document only walks through the installation of mitmproxy on Mac OS for Dyn
 Preparation
 -----------
 
-In terminal, first make sure that you have latest version of ```pip``` installed ([install pip](https://pip.pypa.io/en/stable/installing/)).
+In terminal, first make sure that you have the latest version of ```pip``` installed ([install pip](https://pip.pypa.io/en/stable/installing/)).
 
 If you already had pip, make sure that you are using the latest version by typing the following command in the console:
 ```
