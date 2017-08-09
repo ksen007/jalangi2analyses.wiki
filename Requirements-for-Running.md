@@ -2,7 +2,7 @@
 
 We tested this repository on Mac OS X 10.10 with Chromium browser. This repository mainly depends on [Jalangi2](https://github.com/Samsung/jalangi2), which should work on Mac OS 10.7, and Ubuntu 11.0 and higher. Jalangi2 will NOT work with IE.
 
-  * Latest version of Node.js available at http://nodejs.org/.  We have tested Jalangi with Node v0.10.33.
+  * Node.js v4.6.2. Use [NVS](https://github.com/jasongin/nvs) to switch to an earlier version of Node.js.
   * Chrome browser if you need to test web apps.
   * Python (http://python.org) version 2.7 or higher and less than 3.0.
   
