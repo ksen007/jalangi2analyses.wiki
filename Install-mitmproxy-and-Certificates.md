@@ -13,7 +13,7 @@ pip install -U pip
 
 Next, you need to install ```pyOpenSSL``` by typing the following command in the terminal:
 ```
-pip install pyOpenSSL
+pip install pyOpenSSL==16.2.0
 ```
 
 Install
