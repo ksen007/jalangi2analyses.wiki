@@ -28,3 +28,7 @@ pip install mitmproxy==0.11.3
 **mitm**proxy stands for **m**an-**i**n-**t**he-**m**iddle proxy. HTTPS and SSL are designed to prevent man-in-the-middle-attack. To make mitmproxy capable of intercepting and changing the content in HTTPS, mitmproxy contains a full implementation of Certificate Authority to issue certificate for changed content (In Jalangi, it is the instrumented code). Therefore, we need to manually add mitmproxy's CA system as a legal certificate issuer on our computer.
 
 To make sure that mitmproxy works with HTTPS requests, following the instructions in [this document](https://github.com/ksen007/jalangi2analyses/blob/master/doc/mitmproxy-install.pdf).
+
+#### Common Errors
+**Error**: ```'module' object has no attribute 'SSL_ST_INIT'``` ([Solution](https://github.com/MobSF/Mobile-Security-Framework-MobSF/issues/293))  
+**Error**: ```You are using an outdated version of pyOpenSSL: mitmproxy requires pyOpenSSL 0.14 or greater``` ([Solution](https://github.com/dutzi/tamper/issues/8))
